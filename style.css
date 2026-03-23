@@ -1,0 +1,16 @@
+body{
+  font-family: Arial;
+  padding:20px;
+}
+
+.row{
+  margin-bottom:10px;
+}
+
+input{
+  width:80px;
+}
+
+.hidden{
+  visibility: hidden;
+}
