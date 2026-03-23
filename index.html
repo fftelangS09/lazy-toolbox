@@ -2,13 +2,13 @@
 <html>
 
 <head>
-<meta charset="UTF-8">
+<meta charset="UTF-8" name="viewport" content="width=device-width, initial-scale=1">
 <title>煤炉定价计算器</title>
 <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-
+<div class="container">
 <h2>煤炉定价计算器</h2>
 
 <div class="row">
@@ -21,7 +21,6 @@
 <input type="checkbox" id="splitCheck" onchange="toggleSplit()">
 分装
 </label>
-</div>
 
  <span id="splitArea" class="hidden">
 总页数
@@ -30,6 +29,8 @@
 使用页数
 <input id="usePages" type="number">
  </span>
+</div>
+
 
 <div class="row">
 运费
@@ -66,5 +67,6 @@
 
 <script src="calculator.js"></script>
 
+</div>
 </body>
 </html>
